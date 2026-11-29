@@ -35,7 +35,7 @@
 					<SubType>Code</SubType>
 				</Compile>
 
-				<PackageReference Include="MSTest" Version="4.2.3" />
+				<PackageReference Include="MSTest" Version="4.5.3" />
         
 			</ItemGroup>
 			<PropertyGroup>
